@@ -9,9 +9,9 @@ app.use(express.json());
 const pool = new Pool({
   user: 'postgres',
   host: 'localhost',
-  database: 'secim',
-  password: 'Selin53715',
-  port: 5432,
+  database: '',
+  password: '',
+  port: ,
 });
 
 app.post('/api/login', async (req, res) => {
